@@ -16,7 +16,6 @@ The company name is set to "AM Consultancy BD". Phone/WhatsApp (+880 1764-739306
 
 | Placeholder | Where | Replace with |
 |---|---|---|
-| `House 00, Road 00, Gulshan 2, Dhaka 1212` | index.html (contact) | Your office address |
 | `10+ years`, `200+ clients` | index.html (facts strip) | Your real numbers, or remove them |
 | More social links (LinkedIn, YouTube…) | index.html (footer, "Follow us") | Add them as new list items |
 | Office hours | index.html (top bar, contact) | Your hours |
