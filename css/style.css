@@ -207,7 +207,8 @@ p { margin: 0; }
 
 /* ---------- Services ---------- */
 .services { background: var(--paper); border-block: 1px solid var(--line); }
-.service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
+@media (max-width: 1180px) { .service-grid { grid-template-columns: repeat(3, 1fr); } }
 .service {
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -228,6 +229,31 @@ p { margin: 0; }
 .service p { color: var(--ink-soft); font-size: 0.95rem; }
 .service ul { margin: 0.2rem 0 0; padding-left: 1.1rem; color: var(--ink-soft); font-size: 0.9rem; }
 .service ul li::marker { color: var(--royal-500); }
+
+/* ---------- Clients ---------- */
+.client-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.2rem; }
+.client {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--royal-700);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.4rem;
+  display: flex; flex-direction: column; gap: 0.8rem;
+  min-width: 0;
+}
+.client-mark {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--royal-900); color: #fff;
+  display: grid; place-items: center;
+  font-family: var(--font-condensed); font-weight: 700; letter-spacing: 0.04em;
+}
+.client h3 { font-size: 1.1rem; color: var(--royal-900); }
+.tags { list-style: none; margin: auto 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.tags li {
+  font-family: var(--font-condensed); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+  background: var(--accent-soft); color: var(--royal-800);
+  padding: 0.2rem 0.6rem; border-radius: 999px;
+}
 
 /* ---------- VAT & Tax band ---------- */
 .tax {
