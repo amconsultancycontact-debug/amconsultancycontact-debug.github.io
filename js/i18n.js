@@ -228,6 +228,10 @@ var BN = {
   "VAT": "ভ্যাট",
   "· VAT": "· ভ্যাট",
   "· Tax": "· ট্যাক্স",
+  "17 Dec 2026": "১৭ ডিসেম্বর ২০২৬",
+  "15 Dec 2026": "১৫ ডিসেম্বর ২০২৬",
+  "Illustration of a shirt, a thread spool and rising export bars over a globe": "পৃথিবীর ওপর একটি শার্ট, সুতার রিল ও বাড়তে থাকা রপ্তানির বারের ছবি",
+  "Illustration of an income tax return form and a calendar with 31 December circled": "আয়কর রিটার্ন ফর্ম এবং ৩১ ডিসেম্বর চিহ্নিত ক্যালেন্ডারের ছবি",
 
   // Page title
   "@title": "এএম কনসালটেন্সি বিডি | ঢাকা, বাংলাদেশে বিজনেস, ভ্যাট ও ট্যাক্স কনসালট্যান্ট"
@@ -235,7 +239,7 @@ var BN = {
 
 (function () {
   var KEY = "am-lang";
-  var ATTRS = ["aria-label", "title", "placeholder"];
+  var ATTRS = ["aria-label", "title", "placeholder", "alt"];
   var texts = [];   // [textNode, englishText]
   var attrs = [];   // [element, attribute, englishValue]
   var htmls = [];   // [element, englishHTML, bnHTML]
