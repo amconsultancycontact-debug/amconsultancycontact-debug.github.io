@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t">
+  <title id="t">Illustration: an income tax return form and a calendar marked 31 December</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2a85"/>
+      <stop offset="1" stop-color="#06123d"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.6" fill="#ffffff" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <!-- return form -->
+  <g transform="translate(150 70) rotate(-4)">
+    <rect x="0" y="0" width="380" height="460" rx="14" fill="#ffffff"/>
+    <rect x="0" y="0" width="380" height="74" rx="14" fill="#dbe3ff"/>
+    <rect x="0" y="50" width="380" height="24" fill="#dbe3ff"/>
+    <text x="30" y="48" font-family="Saira Semi Condensed, Saira, Arial, sans-serif" font-weight="700" font-size="30" fill="#0a1d5c" letter-spacing="2">INCOME TAX RETURN</text>
+    <g fill="#2448b8">
+      <rect x="30" y="112" width="22" height="22" rx="4"/>
+      <rect x="30" y="172" width="22" height="22" rx="4"/>
+      <rect x="30" y="232" width="22" height="22" rx="4"/>
+      <rect x="30" y="292" width="22" height="22" rx="4" fill-opacity="0.25"/>
+    </g>
+    <g stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M35 123 l6 6 l10 -12"/>
+      <path d="M35 183 l6 6 l10 -12"/>
+      <path d="M35 243 l6 6 l10 -12"/>
+    </g>
+    <g fill="#c9d3f2">
+      <rect x="70" y="115" width="250" height="14" rx="7"/>
+      <rect x="70" y="175" width="210" height="14" rx="7"/>
+      <rect x="70" y="235" width="270" height="14" rx="7"/>
+      <rect x="70" y="295" width="190" height="14" rx="7"/>
+    </g>
+    <rect x="30" y="350" width="320" height="2" fill="#dde3f2"/>
+    <text x="30" y="405" font-family="Saira, Arial, sans-serif" font-weight="600" font-size="22" fill="#46507a">TAX PAYABLE</text>
+    <text x="350" y="410" text-anchor="end" font-family="Saira Semi Condensed, Saira, Arial, sans-serif" font-weight="800" font-size="40" fill="#0f2a85">Tk</text>
+  </g>
+  <!-- pen -->
+  <g transform="translate(520 380) rotate(-38)">
+    <rect x="0" y="0" width="200" height="26" rx="8" fill="#dbe3ff"/>
+    <rect x="150" y="0" width="12" height="26" fill="#2448b8"/>
+    <path d="M0 0 L-38 13 L0 26 Z" fill="#ffffff"/>
+  </g>
+  <!-- calendar -->
+  <g transform="translate(720 120)">
+    <rect x="0" y="0" width="330" height="330" rx="20" fill="#ffffff"/>
+    <rect x="0" y="0" width="330" height="90" rx="20" fill="#2448b8"/>
+    <rect x="0" y="60" width="330" height="30" fill="#2448b8"/>
+    <rect x="70" y="-24" width="20" height="56" rx="10" fill="#dbe3ff"/>
+    <rect x="240" y="-24" width="20" height="56" rx="10" fill="#dbe3ff"/>
+    <text x="165" y="64" text-anchor="middle" font-family="Saira Semi Condensed, Saira, Arial, sans-serif" font-weight="700" font-size="36" fill="#ffffff" letter-spacing="6">DECEMBER</text>
+    <text x="165" y="262" text-anchor="middle" font-family="Saira Semi Condensed, Saira, Arial, sans-serif" font-weight="800" font-size="150" fill="#0a1d5c">31</text>
+    <circle cx="165" cy="210" r="104" fill="none" stroke="#2448b8" stroke-width="7" stroke-dasharray="18 10"/>
+  </g>
+  <text x="60" y="585" font-family="Saira Semi Condensed, Saira, Arial, sans-serif" font-weight="700" font-size="34" fill="#ffffff" letter-spacing="2">INDIVIDUAL TAX · 2026-27 RETURN</text>
+</svg>

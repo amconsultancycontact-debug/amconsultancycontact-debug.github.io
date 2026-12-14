@@ -475,3 +475,5 @@ p { margin: 0; }
   .post-hero .wrap { padding-block: 2.5rem 5rem; }
   .post-cover { margin-top: -3.5rem; }
 }
+.compare-narrow { min-width: 0; }
+.compare-narrow tbody th { white-space: normal; }
