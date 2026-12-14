@@ -1,5 +1,7 @@
 // Bangla / English language switch.
-// The page is written in English. BN below maps each English text
+// The page is written in English. Longer text (like blog articles) can be
+// written twice, in elements marked data-lang="en" and data-lang="bn" (hidden).
+// BN below maps each English text
 // (spaces collapsed) to its Bangla version. To change a Bangla text,
 // edit its line here. Any English text without a line here stays English.
 // The visitor's choice is remembered on their device.
@@ -214,6 +216,19 @@ var BN = {
   "Chat on WhatsApp": "হোয়াটসঅ্যাপে কথা বলুন",
   "WhatsApp us": "হোয়াটসঅ্যাপ করুন",
 
+  // Blog (shared parts; each post's own text is in its page, in a block marked data-lang="bn")
+  "AM Consultancy BD Blog": "এএম কনসালটেন্সি বিডি ব্লগ",
+  "Business, VAT & tax insights for Bangladesh": "বাংলাদেশের ব্যবসা, ভ্যাট ও ট্যাক্স নিয়ে লেখা",
+  "A new article every week on business, VAT, income tax and the economy, written for owners and finance teams in Bangladesh.": "প্রতি সপ্তাহে ব্যবসা, ভ্যাট, আয়কর ও অর্থনীতি নিয়ে নতুন লেখা, বাংলাদেশের ব্যবসার মালিক ও ফিন্যান্স টিমের জন্য।",
+  "Read article": "পুরো লেখা পড়ুন",
+  "Business & Economy": "ব্যবসা ও অর্থনীতি",
+  "· Business & Economy": "· ব্যবসা ও অর্থনীতি",
+  "Income Tax": "আয়কর",
+  "· Income Tax": "· আয়কর",
+  "VAT": "ভ্যাট",
+  "· VAT": "· ভ্যাট",
+  "· Tax": "· ট্যাক্স",
+
   // Page title
   "@title": "এএম কনসালটেন্সি বিডি | ঢাকা, বাংলাদেশে বিজনেস, ভ্যাট ও ট্যাক্স কনসালট্যান্ট"
 };
@@ -225,6 +240,8 @@ var BN = {
   var attrs = [];   // [element, attribute, englishValue]
   var htmls = [];   // [element, englishHTML, bnHTML]
   var enTitle = document.title;
+  // A page can set its own Bangla title: <meta name="title-bn" content="...">
+  var bnTitleMeta = document.querySelector('meta[name="title-bn"]');
   var collected = false;
   var current = "en";
 
@@ -236,7 +253,7 @@ var BN = {
     var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
       acceptNode: function (n) {
         var p = n.parentNode;
-        if (!p || p.closest("script, style, [data-i18n-html], [data-no-translate]")) return NodeFilter.FILTER_REJECT;
+        if (!p || p.closest("script, style, [data-i18n-html], [data-no-translate], [data-lang]")) return NodeFilter.FILTER_REJECT;
         return BN[norm(n.nodeValue)] ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
       }
     });
@@ -266,7 +283,11 @@ var BN = {
     attrs.forEach(function (a) { a[0].setAttribute(a[1], bn ? BN[norm(a[2])] : a[2]); });
     htmls.forEach(function (h) { h[0].innerHTML = bn ? h[2] : h[1]; });
     document.documentElement.lang = current;
-    document.title = bn ? BN["@title"] : enTitle;
+    document.title = bn ? (bnTitleMeta ? bnTitleMeta.content : BN["@title"]) : enTitle;
+    // Blocks written in both languages: data-lang="en" / data-lang="bn"
+    document.querySelectorAll("[data-lang]").forEach(function (el) {
+      el.hidden = el.getAttribute("data-lang") !== current;
+    });
     var btn = document.getElementById("lang-toggle");
     if (btn) {
       btn.textContent = bn ? "English" : "বাংলা";
