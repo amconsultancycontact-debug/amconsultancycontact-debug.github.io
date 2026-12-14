@@ -1,5 +1,6 @@
 // EDIT: the email address that receives contact form messages
 var CONTACT_EMAIL = "contact.amconsultancy@gmail.com";
+var t = window.amT || function (s) { return s; };
 
 (function () {
   // Mobile menu
@@ -34,7 +35,7 @@ var CONTACT_EMAIL = "contact.amconsultancy@gmail.com";
       var message = form.message.value.trim();
       if (!name || !email || !message) {
         status.hidden = false;
-        status.textContent = "Please fill in your name, email and message.";
+        status.textContent = t("Please fill in your name, email and message.");
         return;
       }
       var subject = "Consultation request: " + form.service.value;
@@ -49,7 +50,7 @@ var CONTACT_EMAIL = "contact.amconsultancy@gmail.com";
         "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(body);
       status.hidden = false;
-      status.textContent = "Your email app should open with the message ready to send. If it does not, email us at " + CONTACT_EMAIL + ".";
+      status.textContent = t("Your email app should open with the message ready to send. If it does not, email us at") + " " + CONTACT_EMAIL + ".";
     });
   }
 })();
