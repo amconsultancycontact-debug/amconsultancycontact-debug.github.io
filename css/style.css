@@ -19,10 +19,10 @@
   --on-royal: #eef1fb;
   --on-royal-soft: #b9c3e6;
 
-  --font-display: "Saira Semi Condensed", "Saira", "Segoe UI", system-ui, sans-serif;
-  --font-body: "Saira", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --font-condensed: "Saira Condensed", "Saira", "Segoe UI", sans-serif;
-  --font-extra: "Saira Extra Condensed", "Saira Condensed", sans-serif;
+  --font-display: "Saira Semi Condensed", "Saira", "Noto Sans Bengali", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Saira", "Noto Sans Bengali", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-condensed: "Saira Condensed", "Saira", "Noto Sans Bengali", "Segoe UI", sans-serif;
+  --font-extra: "Saira Extra Condensed", "Saira Condensed", "Noto Sans Bengali", sans-serif;
 
   --radius: 10px;
   --wrap: 1180px;
@@ -122,14 +122,30 @@ p { margin: 0; }
 .menu .btn { padding: 0.6rem 1.2rem; }
 .menu .btn-gold, .menu .btn-gold:hover { color: var(--royal-800); }
 
+/* Bangla / English switch */
+.menu { order: 1; margin-left: auto; }
+.lang-toggle {
+  order: 2;
+  background: transparent; color: #fff; cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.45); border-radius: 999px;
+  padding: 0.4rem 0.9rem; font: 600 0.9rem/1.2 var(--font-body);
+}
+.lang-toggle:hover, .lang-toggle:focus-visible { background: #fff; color: var(--royal-800); }
+.lang-toggle[lang="bn"] { font-family: "Noto Sans Bengali", var(--font-body); }
+/* Bangla script needs normal spacing and a bit more line height */
+html[lang="bn"] body :not(.brand-name):not(.brand-name *):not(.brand-mark) { letter-spacing: normal; }
+html[lang="bn"] body { line-height: 1.75; }
+html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3, html[lang="bn"] .hero-title { line-height: 1.35; }
+
 .menu-toggle {
-  display: none;
+  display: none; order: 3;
   background: none; border: 1px solid rgba(255,255,255,0.3); color: #fff;
   border-radius: 8px; padding: 0.45rem 0.7rem; font-size: 1.1rem; cursor: pointer;
 }
 
 @media (max-width: 900px) {
   .menu-toggle { display: block; }
+  .lang-toggle { margin-left: auto; padding: 0.3rem 0.7rem; font-size: 0.82rem; }
   .menu {
     display: none;
     position: absolute; left: 0; right: 0; top: 100%;

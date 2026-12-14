@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Blog: Business, VAT &amp; Tax Insights for Bangladesh | AM Consultancy BD</title>
+  <meta name="title-bn" content="ব্লগ: ব্যবসা, ভ্যাট ও ট্যাক্স | এএম কনসালটেন্সি বিডি">
   <meta name="description" content="Weekly articles from AM Consultancy BD on business, VAT, income tax and the economy in Bangladesh.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://amconsultancycontact-debug.github.io/blog/">
@@ -19,7 +20,7 @@
   <meta name="theme-color" content="#0f2a85">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700;800&family=Saira+Semi+Condensed:wght@600;700;800&family=Saira+Condensed:wght@600;700&family=Saira+Extra+Condensed:wght@700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700;800&family=Saira+Semi+Condensed:wght@600;700;800&family=Saira+Condensed:wght@600;700&family=Saira+Extra+Condensed:wght@700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -40,6 +41,7 @@
         <span class="brand-mark">AM</span>
         <span class="brand-name">AM CONSULTANCY<small>Bangladesh</small></span>
       </a>
+      <button class="lang-toggle" id="lang-toggle" type="button" lang="bn" aria-label="বাংলায় দেখুন">বাংলা</button>
       <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">&#9776;</button>
       <ul class="menu" id="menu">
         <li><a href="../#about">About</a></li>
@@ -63,7 +65,8 @@
 
     <section class="section">
       <div class="wrap">
-        <!-- NEW POSTS: copy one <article class="post-card"> block, put it first, and change the link, image, date, tag, title and summary -->
+        <!-- NEW POSTS: copy one <article class="post-card"> block, put it first, and change the link, image, date, tag, title and summary.
+             Bangla: keep the data-lang="bn" twins of the title and summary, and add the date to BN in js/i18n.js -->
         <div class="post-grid">
           <article class="post-card">
             <a class="post-card-img" href="income-tax-return-2026-27-changes.html" tabindex="-1" aria-hidden="true">
@@ -82,8 +85,10 @@
             </a>
             <div class="post-card-body">
               <p class="post-card-meta"><span class="tag">Business &amp; Economy</span> <time datetime="2026-12-17">17 Dec 2026</time></p>
-              <h2><a href="bangladesh-garments-industry-2026.html">Bangladesh garments industry in December 2026: where we stand, and how we compare with the top exporters</a></h2>
-              <p>Exports, the new Tk 17,000 minimum wage, US tariffs and the LDC deferral, compared with China, Vietnam, Türkiye and India.</p>
+              <h2 data-lang="en"><a href="bangladesh-garments-industry-2026.html">Bangladesh garments industry in December 2026: where we stand, and how we compare with the top exporters</a></h2>
+              <h2 lang="bn" data-lang="bn" hidden><a href="bangladesh-garments-industry-2026.html">ডিসেম্বর ২০২৬-এ বাংলাদেশের পোশাক শিল্প: আমরা কোথায় দাঁড়িয়ে, আর শীর্ষ রপ্তানিকারকদের তুলনায় কেমন</a></h2>
+              <p data-lang="en">Exports, the new Tk 17,000 minimum wage, US tariffs and the LDC deferral, compared with China, Vietnam, Türkiye and India.</p>
+              <p lang="bn" data-lang="bn" hidden>রপ্তানি, ১৭,০০০ টাকার নতুন ন্যূনতম মজুরি, মার্কিন শুল্ক ও এলডিসি উত্তরণ পেছানো, সাথে চীন, ভিয়েতনাম, তুরস্ক ও ভারতের সাথে তুলনা।</p>
               <a class="read-more" href="bangladesh-garments-industry-2026.html">Read article <span aria-hidden="true">→</span></a>
             </div>
           </article>
@@ -139,6 +144,7 @@
 
   <a class="whatsapp" href="https://wa.me/8801764739306" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp us</a>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/main.js"></script>
 </body>
 </html>

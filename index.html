@@ -118,7 +118,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700;800&family=Saira+Semi+Condensed:wght@600;700;800&family=Saira+Condensed:wght@600;700&family=Saira+Extra+Condensed:wght@700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700;800&family=Saira+Semi+Condensed:wght@600;700;800&family=Saira+Condensed:wght@600;700&family=Saira+Extra+Condensed:wght@700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -141,6 +141,7 @@
         <span class="brand-mark">AM</span>
         <span class="brand-name">AM CONSULTANCY<small>Bangladesh</small></span>
       </a>
+      <button class="lang-toggle" id="lang-toggle" type="button" lang="bn" aria-label="বাংলায় দেখুন">বাংলা</button>
       <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">&#9776;</button>
       <ul class="menu" id="menu">
         <li><a href="#about">About</a></li>
@@ -162,7 +163,7 @@
       <div class="wrap">
         <div>
           <h1 class="eyebrow">AM Consultancy BD · Business, VAT &amp; Tax Consultant in Dhaka, Bangladesh</h1>
-          <p class="hero-title">Plan the growth. <em>Stay compliant</em> while you do it.</p>
+          <p class="hero-title" data-i18n-html="hero-title">Plan the growth. <em>Stay compliant</em> while you do it.</p>
           <p class="lead">We help Bangladeshi founders and companies build bankable business plans, expand into new markets, read their numbers clearly, and keep VAT and income tax filings on time with NBR.</p>
           <div class="hero-actions">
             <a class="btn btn-gold" href="#contact">Book a free consultation</a>
@@ -540,6 +541,7 @@
   <!-- WhatsApp number, digits only with country code -->
   <a class="whatsapp" href="https://wa.me/8801764739306" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp us</a>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
