@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t">
+  <title id="t">Illustration: a shirt, a thread spool and rising export bars for the Bangladesh garments industry</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1d5c"/>
+      <stop offset="1" stop-color="#06123d"/>
+    </linearGradient>
+    <pattern id="weave" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 12h24M12 0v24" stroke="#ffffff" stroke-opacity="0.05" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#weave)"/>
+  <!-- globe lines -->
+  <g fill="none" stroke="#2448b8" stroke-opacity="0.55" stroke-width="2">
+    <circle cx="930" cy="300" r="250"/>
+    <ellipse cx="930" cy="300" rx="120" ry="250"/>
+    <ellipse cx="930" cy="300" rx="250" ry="95"/>
+    <path d="M680 300h500M930 50v500"/>
+  </g>
+  <!-- export bars -->
+  <g fill="#ffffff">
+    <rect x="720" y="400" width="54" height="130" rx="6" fill-opacity="0.35"/>
+    <rect x="796" y="350" width="54" height="180" rx="6" fill-opacity="0.5"/>
+    <rect x="872" y="290" width="54" height="240" rx="6" fill-opacity="0.65"/>
+    <rect x="948" y="230" width="54" height="300" rx="6" fill-opacity="0.82"/>
+    <rect x="1024" y="170" width="54" height="360" rx="6"/>
+  </g>
+  <path d="M708 398 L823 336 L899 278 L975 214 L1051 150" fill="none" stroke="#dbe3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 14"/>
+  <circle cx="1051" cy="150" r="10" fill="#dbe3ff"/>
+  <!-- shirt -->
+  <g transform="translate(150 120)">
+    <path d="M120 0 L200 0 Q160 50 120 0 Z" fill="#dbe3ff"/>
+    <path d="M110 0 L40 30 L0 120 L60 145 L80 105 L80 390 L240 390 L240 105 L260 145 L320 120 L280 30 L210 0 Q160 60 110 0 Z" fill="#ffffff"/>
+    <path d="M160 45 V390" stroke="#2448b8" stroke-width="4" stroke-dasharray="10 10"/>
+    <circle cx="160" cy="120" r="7" fill="#0f2a85"/>
+    <circle cx="160" cy="190" r="7" fill="#0f2a85"/>
+    <circle cx="160" cy="260" r="7" fill="#0f2a85"/>
+    <circle cx="160" cy="330" r="7" fill="#0f2a85"/>
+    <path d="M195 150 h28 v34 h-28 z" fill="none" stroke="#2448b8" stroke-width="4"/>
+  </g>
+  <!-- thread spool -->
+  <g transform="translate(520 330)">
+    <rect x="0" y="0" width="110" height="18" rx="6" fill="#dbe3ff"/>
+    <rect x="12" y="18" width="86" height="150" fill="#2448b8"/>
+    <g stroke="#ffffff" stroke-opacity="0.55" stroke-width="3">
+      <path d="M12 40h86M12 62h86M12 84h86M12 106h86M12 128h86M12 150h86"/>
+    </g>
+    <rect x="0" y="168" width="110" height="18" rx="6" fill="#dbe3ff"/>
+    <path d="M98 70 C170 60 150 -60 40 -120 S -160 -150 -200 -160" fill="none" stroke="#dbe3ff" stroke-width="3"/>
+  </g>
+  <text x="60" y="585" font-family="Saira Semi Condensed, Saira, Arial, sans-serif" font-weight="700" font-size="34" fill="#ffffff" letter-spacing="2">BANGLADESH GARMENTS · DECEMBER 2026</text>
+</svg>
