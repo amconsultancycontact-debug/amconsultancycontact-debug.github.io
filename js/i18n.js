@@ -233,6 +233,16 @@ var BN = {
   "Illustration of a shirt, a thread spool and rising export bars over a globe": "পৃথিবীর ওপর একটি শার্ট, সুতার রিল ও বাড়তে থাকা রপ্তানির বারের ছবি",
   "Illustration of an income tax return form and a calendar with 31 December circled": "আয়কর রিটার্ন ফর্ম এবং ৩১ ডিসেম্বর চিহ্নিত ক্যালেন্ডারের ছবি",
 
+  // Company setup page (company-setup-bangladesh.html) and its links
+  "Company setup": "কোম্পানি গঠন",
+  "Company setup for foreign investors": "বিদেশি বিনিয়োগকারীদের কোম্পানি গঠন",
+  "Company setup in Bangladesh for foreign investors": "বিদেশি বিনিয়োগকারীদের জন্য বাংলাদেশে কোম্পানি গঠন",
+  "RJSC incorporation, Invest Bangladesh (formerly BIDA), e-TIN, trade licence, BIN and VAT registration, handled by one team.": "RJSC নিবন্ধন, ইনভেস্ট বাংলাদেশ (আগের BIDA), ই-টিআইএন, ট্রেড লাইসেন্স, BIN ও ভ্যাট নিবন্ধন, সব এক টিমের হাতে।",
+  "See the setup guide": "কোম্পানি গঠনের গাইড দেখুন",
+  "Services · Foreign investment": "সেবা · বিদেশি বিনিয়োগ",
+  "WhatsApp +880 1764-739306": "হোয়াটসঅ্যাপ +880 1764-739306",
+  "Email us": "ইমেইল করুন",
+
   // Page title
   "@title": "এএম কনসালটেন্সি বিডি | ঢাকা, বাংলাদেশে বিজনেস, ভ্যাট ও ট্যাক্স কনসালট্যান্ট"
 };

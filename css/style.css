@@ -118,6 +118,8 @@ p { margin: 0; }
 
 .menu { display: flex; align-items: center; gap: 1.6rem; list-style: none; margin: 0; padding: 0; }
 .menu a { color: var(--on-royal); text-decoration: none; font-weight: 600; font-size: 0.93rem; }
+.menu a { white-space: nowrap; }
+@media (max-width: 1240px) and (min-width: 1061px) { .menu { gap: 1rem; } .menu a { font-size: 0.86rem; } .menu .btn { padding: 0.55rem 0.9rem; } }
 .menu a:hover { color: var(--accent); }
 .menu .btn { padding: 0.6rem 1.2rem; }
 .menu .btn-gold, .menu .btn-gold:hover { color: var(--royal-800); }
@@ -143,7 +145,7 @@ html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3, html[lang="bn"] .her
   border-radius: 8px; padding: 0.45rem 0.7rem; font-size: 1.1rem; cursor: pointer;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1060px) {
   .menu-toggle { display: block; }
   .lang-toggle { margin-left: auto; padding: 0.3rem 0.7rem; font-size: 0.82rem; }
   .menu {
@@ -493,3 +495,30 @@ html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3, html[lang="bn"] .her
 }
 .compare-narrow { min-width: 0; }
 .compare-narrow tbody th { white-space: normal; }
+
+/* =========================================================
+   Company setup page (company-setup-bangladesh.html)
+   ========================================================= */
+.setup-sub { color: var(--on-royal-soft); font-size: 1.1rem; max-width: 46rem; }
+.setup-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.6rem; }
+.setup-stats { margin-top: -4rem !important; position: relative; }
+.setup-stats .stat { box-shadow: 0 14px 32px rgba(6, 18, 61, 0.14); }
+.setup-body { padding-top: 0; }
+.setup-steps { list-style: none; padding-left: 0 !important; counter-reset: step; }
+.setup-steps li { counter-increment: step; position: relative; padding: 1.1rem 1.2rem 1.1rem 4.2rem; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+.setup-steps li + li { margin-top: 0.8rem; }
+.setup-steps li::before { content: counter(step); position: absolute; left: 1.1rem; top: 1.1rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--royal-700); color: #fff; font-family: var(--font-display); font-weight: 700; display: grid; place-items: center; }
+.setup-steps h3 { margin: 0 0 0.3rem !important; font-size: 1.15rem; }
+.setup-steps p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; }
+.setup-note { border-left: 4px solid var(--royal-700); background: var(--accent-soft); border-radius: var(--radius); padding: 1.2rem 1.4rem; margin-top: 2rem !important; }
+.setup-note h3 { margin: 0 0 0.4rem !important; }
+.setup-note p { margin: 0; }
+.setup-contact { list-style: none; padding-left: 0 !important; margin: 0 0 1.3rem; color: var(--on-royal-soft); }
+.setup-contact b { color: #fff; }
+.post-body .setup-contact a { color: #fff; }
+@media (max-width: 760px) { .setup-stats { margin-top: -3rem !important; } .setup-steps li { padding-left: 3.6rem; } .setup-steps li::before { left: 0.8rem; } }
+
+/* Company setup banner on the home page */
+.setup-banner { margin-top: 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; background: var(--royal-700); color: var(--on-royal); border-radius: var(--radius); padding: 1.6rem 1.8rem; }
+.setup-banner h3 { color: #fff; font-size: 1.35rem; margin: 0 0 0.3rem; }
+.setup-banner p { color: var(--on-royal-soft); margin: 0; max-width: 46rem; }
