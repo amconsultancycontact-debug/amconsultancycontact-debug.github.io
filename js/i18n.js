@@ -230,6 +230,8 @@ var BN = {
   "· Tax": "· ট্যাক্স",
   "17 Dec 2026": "১৭ ডিসেম্বর ২০২৬",
   "14 Dec 2026": "১৪ ডিসেম্বর ২০২৬",
+  "21 Dec 2026": "২১ ডিসেম্বর ২০২৬",
+  "Illustration of a VAT invoice, a 15 percent badge and a calendar split into four quarters": "একটি ভ্যাট চালান, ১৫ শতাংশ চিহ্ন এবং চার ত্রৈমাসিকে ভাগ করা একটি ক্যালেন্ডারের ছবি",
   "Illustration of a shirt, a thread spool and rising export bars over a globe": "পৃথিবীর ওপর একটি শার্ট, সুতার রিল ও বাড়তে থাকা রপ্তানির বারের ছবি",
   "Illustration of an income tax return form and a calendar with 31 December circled": "আয়কর রিটার্ন ফর্ম এবং ৩১ ডিসেম্বর চিহ্নিত ক্যালেন্ডারের ছবি",
 
